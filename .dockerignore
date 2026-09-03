@@ -1,0 +1,31 @@
+# Environment and secrets
+.env
+.env.*
+*.env
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Version control
+.git/
+.gitignore
+
+# Docker and CI/CD artifacts
+.dockerignore
+Dockerfile*
+docker-compose*
+
+# Documentation and tests
+tests/
+*.md
